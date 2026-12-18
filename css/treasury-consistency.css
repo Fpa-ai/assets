@@ -1,0 +1,18 @@
+/* Shared shell alignment for Treasury-style workspaces */
+:root {
+  --radius: 13px;
+  --radius-sm: 9px;
+  --sidebar-w: 264px;
+  --sidebar-w-collapsed: 74px;
+}
+
+[data-theme="light"] {
+  --bg: #F5F7FB;
+  --panel-2: #FBFCFE;
+  --panel-3: #EEF2F9;
+}
+
+.content { max-width: 1500px; }
+.page-head { margin-bottom: 20px; }
+.panel-head { padding: 16px 18px 12px; }
+.kpi { min-height: 132px; }
